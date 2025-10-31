@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>create_area</title>
+</head>
+<body>
+<h1>create_area</h1>
+<form method="POST" enctype="multipart/form-data">
+    {%csrf_token%}
+    {{form.as_p}}
+    <button class="btn6" type="submit" >Сохранить</button>
+</form>
+</body>
+</html>
